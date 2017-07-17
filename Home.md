@@ -1,7 +1,7 @@
 
 # Projeto de Computação Gráfica
 
-O projeto apresentado, orientado pelo docente Mário Lazier, tem como objetivo o desenvolvimento de um jogo. Tal jogo está sendo realizado de forma incremental, de forma de será composto por:
+O projeto apresentado, orientado pelo docente Mário Lazier, tem como objetivo o desenvolvimento de um jogo. Tal jogo está sendo realizado de forma incremental, de forma que será composto por:
 
 * Cinco objetos, sendo quatro deles baseados na animação Toy Story;
 * Dois movimentos distintos;
