@@ -3,7 +3,7 @@
 
 O projeto apresentado, orientado pelo docente Mário Lazier, tem como objetivo o desenvolvimento de um jogo. Tal jogo está sendo realizado de forma incremental, de forma que será composto por:
 
-- [x] Cinco objetos, sendo quatro deles baseados na animação Toy Story;
+- [x] Mais de cinco objetos, sendo quatro deles baseados na animação Toy Story;
 - [x] Dois movimentos distintos;
 - [x] Curva de bézier;
 - [x] Textura;
