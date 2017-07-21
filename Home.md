@@ -15,7 +15,7 @@ O jogo em questão apresentará um labirinto composto por bolas. Ao iniciar a pa
 
 # Divisão de tarefas, dificuldades, biblioteca
 
-Uma dificuldade foi aprender a manipular os dados através da biblioteca [@threeJS](https://threejs.org/), e também conseguir fazer a modelagem e consequentemente a animação do personagem Bala no Alvo no blender. Onde foi necessário aprender a exportar o objeto em formato de JSON e manipulá-lo com a biblioteca.
+Uma dificuldade foi aprender a manipular os dados através da biblioteca [threeJS](https://threejs.org/), e também conseguir fazer a modelagem e consequentemente a animação do personagem Bala no Alvo no blender. Onde foi necessário aprender a exportar o objeto em formato de JSON e manipulá-lo com a biblioteca.
 
 A divisão de trabalho do grupo foi feita com cada membro procurando certas funcionalidades da biblioteca conforme a nossa necessidade, como por exemplo, precisávamos da colisão de objetos, assim, todos os membros do grupo procuraram conseguir esse feito, sempre compartilhando entre os membros o que era descoberto.
 
